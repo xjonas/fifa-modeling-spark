@@ -1,13 +1,6 @@
-## AI Systems and Toolchains Project - FIFA Players
-
-### Authors: 
-- Jonas Greinwald - jgreinwa
-- Nima Pourafzal - npourafz
-
-### Video 
-- Find the videos under these links:
-- Local Machine Walktrough: https://cmu.box.com/s/aw8kus9lso5f320ygvnywe1bpljypce3
-- Google Cloud walktrough: https://cmu.app.box.com/s/tocreat5hwailkq3s142uulrrqcfmskd
+## FIFA Players data systems modeling
+### Overview
+Conduct data analysis and ML modeling on Fifa player statistics dataset for 2015-2022. Tools: Apache Kafka, Apache Spark, and Google Hadoop Cluster. 
 
 ### How to run the project:
 1) Create a virtual environment that is able to run a jupyter notebook. Install required packages from **requirements.txt** - You should be able to run the spark connection as is. If not, you may need to change the IP address in this section.:
@@ -292,16 +285,3 @@ To deploy the notebook code to the cloud, follow the steps in order (adapted fro
 17) Steps 15 and 16 must be done for each worker as well at the root level. For clearer instructions on this, refer to the video demonstration
 18) Lastly, re-initiate the Docker postgres instance by running the following code in the cloud terminal: docker start postgres
 19) Everything has now been set up for the proper deployment of our code to the cloud. The code in the **project-1-cloud.ipynb** file can be run as is, with a couple of important notes. When initializing the JDBC connection, ensure that you substitute your own password and the VM IP address found in step 13. These changes are highlighted in the video demonstration.
-
-### Citations:
-[1] Apache Spark API SQL Reference - pyspark.sql.Column.cast (2025), https://spark.apache.org/docs/latest/api/python/reference/pyspark.sql/api/pyspark.sql.Column.cast.html, Last accessed 09-28-2025
-
-[2] Apache Spark SQL API Reference - Built-in Functions (2025), https://spark.apache.org/docs/latest/api/sql/index.html#aggregate, Last accessed 09-28-2025
-
-[3] PySpark Collect() – Retrieve data from DataFrame (2025), https://sparkbyexamples.com/pyspark/pyspark-collect/, Last accessed 09-28-2025
-
-[4] Removing duplicates from rows based on specific columns in an RDD/Spark DataFrame (2015), https://stackoverflow.com/questions/30248221/removing-duplicates-from-rows-based-on-specific-columns-in-an-rdd-spark-datafram, Last accessed 09-28-2025
-
-[5] Youtube API Documentation - search:list (2025), https://developers.google.com/youtube/v3/docs/search/list, Last accessed 09-28-2025
-
-[6] Run Postgres in a Docker Container (2024), https://www.youtube.com/watch?v=Hs9Fh1fr5s8, Last accessed 11-08-2025
